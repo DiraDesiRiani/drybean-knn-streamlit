@@ -1,0 +1,76 @@
+.block-container {
+    max-width: 1180px;
+    padding-top: 1.5rem;
+}
+
+/* Header Ringkas Dashboard */
+.dash-header {
+    border-left: 5px solid #2d6a4f;
+    padding: 0.25rem 0 0.25rem 1rem;
+    margin-bottom: 1.25rem;
+}
+.dash-header h1 {
+    margin: 0;
+    font-size: 1.9rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+}
+.dash-header p {
+    margin: 0.2rem 0 0 0;
+    opacity: 0.8;
+    font-size: 0.95rem;
+}
+
+/* Kartu Metrik KPI di Atas */
+[data-testid="stMetric"] {
+    background: rgba(45, 106, 79, 0.12);
+    border: 1px solid rgba(82, 183, 136, 0.35);
+    border-radius: 14px;
+    padding: 14px 16px;
+}
+
+/* Kartu Hasil Prediksi Utama */
+.pred-panel {
+    background: linear-gradient(135deg, #1b4332 0%, #2d6a4f 100%);
+    border: 1px solid rgba(149, 213, 178, 0.35);
+    border-radius: 18px;
+    padding: 2rem;
+    color: #ffffff;
+    text-align: center;
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.25);
+}
+.pred-panel .label {
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #b7e4c7;
+    margin: 0;
+}
+.pred-panel .kelas {
+    font-size: 2.6rem;
+    font-weight: 800;
+    margin: 0.35rem 0;
+    color: #ffffff;
+}
+.pred-panel .conf {
+    font-size: 1rem;
+    color: #d8f3dc;
+    margin: 0;
+}
+
+/* Placeholder Sebelum Prediksi */
+.pred-empty {
+    border: 2px dashed rgba(82, 183, 136, 0.5);
+    border-radius: 18px;
+    padding: 3.5rem 1.5rem;
+    text-align: center;
+    background: rgba(27, 67, 50, 0.12);
+}
+
+/* Tombol Prediksi di Sidebar */
+div.stButton > button {
+    width: 100%;
+    border-radius: 10px;
+    font-weight: 700;
+    padding: 0.6rem 1rem;
+}
